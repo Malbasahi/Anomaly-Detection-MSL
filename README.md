@@ -3,10 +3,11 @@
 This repository contains the full implementation of the paper **“Ontology-Grounded NLP with Anomaly Detection for Autonomous Science Discovery on Mars.”**
 It includes data preprocessing, subsystem-grounded textification, six classification models, and the full visualization suite used in the final report.
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Malbasahi/Anomaly-Detection-MSL/main/marsrover.png" width="600">
+  <img src="./marsrover.png" width="600">
   <br>
-  <em>Figure 1. Mars Rover.</em>
+  <em>Figure 1. Robotic manipulation for autonomous scientific exploration on Mars.</em>
 </p>
+
 ---
 
 ## Overview
