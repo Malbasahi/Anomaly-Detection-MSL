@@ -6,7 +6,7 @@ It includes data preprocessing, subsystem-grounded textification, six classifica
 <p align=center
   <img scr= "marsrover.png" width="600">
   <br>
-  <em>Figure 1. Spiral soft robotic manipulator.</em>
+  <em>Figure 1. Mars Rover.</em>
 </p> 
 ---
 
