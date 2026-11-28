@@ -4,7 +4,7 @@ This repository contains the full implementation of the paper **“Ontology-Grou
 It includes data preprocessing, subsystem-grounded textification, six classification models, and the full visualization suite used in the final report.
 
 <p align=center
-  <img scr= "marsrover.png" width="600">
+  <img scr= "Anomaly-detection-MSL/marsrover.png" width="600">
   <br>
   <em>Figure 1. Mars Rover.</em>
 </p> 
